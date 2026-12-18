@@ -1,0 +1,913 @@
+{
+ "mats": [
+  {
+   "name": "Wood_Dark",
+   "r": 0.2,
+   "g": 0.11,
+   "b": 0.07,
+   "metallic": 0.0,
+   "smooth": 0.45,
+   "emission": 0
+  },
+  {
+   "name": "Wood_Mid",
+   "r": 0.4,
+   "g": 0.24,
+   "b": 0.13,
+   "metallic": 0.0,
+   "smooth": 0.4,
+   "emission": 0
+  },
+  {
+   "name": "Wood_Light",
+   "r": 0.62,
+   "g": 0.45,
+   "b": 0.28,
+   "metallic": 0.0,
+   "smooth": 0.35,
+   "emission": 0
+  },
+  {
+   "name": "Fabric_White",
+   "r": 0.82,
+   "g": 0.8,
+   "b": 0.74,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Fabric_Red",
+   "r": 0.42,
+   "g": 0.06,
+   "b": 0.07,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Fabric_Green",
+   "r": 0.1,
+   "g": 0.22,
+   "b": 0.16,
+   "metallic": 0.0,
+   "smooth": 0.25,
+   "emission": 0
+  },
+  {
+   "name": "Fabric_Beige",
+   "r": 0.66,
+   "g": 0.58,
+   "b": 0.45,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Fabric_Gold",
+   "r": 0.62,
+   "g": 0.48,
+   "b": 0.22,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Leather_Brown",
+   "r": 0.28,
+   "g": 0.15,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.5,
+   "emission": 0
+  },
+  {
+   "name": "Leather_Black",
+   "r": 0.06,
+   "g": 0.05,
+   "b": 0.05,
+   "metallic": 0.0,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Metal_Brass",
+   "r": 0.78,
+   "g": 0.6,
+   "b": 0.28,
+   "metallic": 0.9,
+   "smooth": 0.65,
+   "emission": 0
+  },
+  {
+   "name": "Metal_Bronze",
+   "r": 0.45,
+   "g": 0.28,
+   "b": 0.14,
+   "metallic": 0.85,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Metal_Dark",
+   "r": 0.12,
+   "g": 0.12,
+   "b": 0.13,
+   "metallic": 0.8,
+   "smooth": 0.45,
+   "emission": 0
+  },
+  {
+   "name": "Metal_Chrome",
+   "r": 0.75,
+   "g": 0.76,
+   "b": 0.78,
+   "metallic": 1.0,
+   "smooth": 0.8,
+   "emission": 0
+  },
+  {
+   "name": "Metal_Green",
+   "r": 0.2,
+   "g": 0.27,
+   "b": 0.24,
+   "metallic": 0.6,
+   "smooth": 0.35,
+   "emission": 0
+  },
+  {
+   "name": "Paper",
+   "r": 0.9,
+   "g": 0.87,
+   "b": 0.78,
+   "metallic": 0.0,
+   "smooth": 0.05,
+   "emission": 0
+  },
+  {
+   "name": "Paper_Old",
+   "r": 0.78,
+   "g": 0.7,
+   "b": 0.52,
+   "metallic": 0.0,
+   "smooth": 0.05,
+   "emission": 0
+  },
+  {
+   "name": "Plastic_Black",
+   "r": 0.04,
+   "g": 0.04,
+   "b": 0.04,
+   "metallic": 0.0,
+   "smooth": 0.6,
+   "emission": 0
+  },
+  {
+   "name": "Plastic_Cream",
+   "r": 0.8,
+   "g": 0.76,
+   "b": 0.66,
+   "metallic": 0.0,
+   "smooth": 0.5,
+   "emission": 0
+  },
+  {
+   "name": "Ceramic_White",
+   "r": 0.88,
+   "g": 0.88,
+   "b": 0.85,
+   "metallic": 0.0,
+   "smooth": 0.75,
+   "emission": 0
+  },
+  {
+   "name": "Ceramic_Teal",
+   "r": 0.15,
+   "g": 0.35,
+   "b": 0.36,
+   "metallic": 0.0,
+   "smooth": 0.7,
+   "emission": 0
+  },
+  {
+   "name": "Plant_Green",
+   "r": 0.12,
+   "g": 0.3,
+   "b": 0.12,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Plant_Dark",
+   "r": 0.06,
+   "g": 0.18,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Soil",
+   "r": 0.15,
+   "g": 0.1,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.05,
+   "emission": 0
+  },
+  {
+   "name": "LampShade",
+   "r": 0.95,
+   "g": 0.8,
+   "b": 0.55,
+   "metallic": 0.0,
+   "smooth": 0.1,
+   "emission": 0.9
+  },
+  {
+   "name": "Bulb",
+   "r": 1.0,
+   "g": 0.85,
+   "b": 0.6,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 3.0
+  },
+  {
+   "name": "Glass",
+   "r": 0.1,
+   "g": 0.13,
+   "b": 0.15,
+   "metallic": 0.2,
+   "smooth": 0.95,
+   "emission": 0
+  },
+  {
+   "name": "Mirror",
+   "r": 0.55,
+   "g": 0.58,
+   "b": 0.6,
+   "metallic": 1.0,
+   "smooth": 0.95,
+   "emission": 0
+  },
+  {
+   "name": "Book_Red",
+   "r": 0.4,
+   "g": 0.08,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Book_Blue",
+   "r": 0.08,
+   "g": 0.14,
+   "b": 0.3,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Book_Green",
+   "r": 0.1,
+   "g": 0.24,
+   "b": 0.12,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Book_Brown",
+   "r": 0.35,
+   "g": 0.22,
+   "b": 0.1,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Towel",
+   "r": 0.86,
+   "g": 0.85,
+   "b": 0.8,
+   "metallic": 0.0,
+   "smooth": 0.05,
+   "emission": 0
+  },
+  {
+   "name": "Blood_Dry",
+   "r": 0.22,
+   "g": 0.03,
+   "b": 0.02,
+   "metallic": 0.0,
+   "smooth": 0.4,
+   "emission": 0
+  },
+  {
+   "name": "Rubber",
+   "r": 0.08,
+   "g": 0.08,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Screen",
+   "r": 0.1,
+   "g": 0.25,
+   "b": 0.18,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 1.2
+  },
+  {
+   "name": "Skin_Light",
+   "r": 0.86,
+   "g": 0.68,
+   "b": 0.56,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Skin_Mid",
+   "r": 0.76,
+   "g": 0.57,
+   "b": 0.44,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Skin_Pale",
+   "r": 0.82,
+   "g": 0.78,
+   "b": 0.74,
+   "metallic": 0.0,
+   "smooth": 0.25,
+   "emission": 0
+  },
+  {
+   "name": "Hair_Black",
+   "r": 0.03,
+   "g": 0.03,
+   "b": 0.03,
+   "metallic": 0.0,
+   "smooth": 0.45,
+   "emission": 0
+  },
+  {
+   "name": "Hair_Brown",
+   "r": 0.13,
+   "g": 0.08,
+   "b": 0.05,
+   "metallic": 0.0,
+   "smooth": 0.4,
+   "emission": 0
+  },
+  {
+   "name": "Hair_Gray",
+   "r": 0.42,
+   "g": 0.4,
+   "b": 0.38,
+   "metallic": 0.0,
+   "smooth": 0.35,
+   "emission": 0
+  },
+  {
+   "name": "Eye_Dark",
+   "r": 0.02,
+   "g": 0.02,
+   "b": 0.02,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Navy",
+   "r": 0.06,
+   "g": 0.08,
+   "b": 0.16,
+   "metallic": 0.0,
+   "smooth": 0.25,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Shirt",
+   "r": 0.86,
+   "g": 0.86,
+   "b": 0.84,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Tie",
+   "r": 0.35,
+   "g": 0.05,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.4,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Brown",
+   "r": 0.32,
+   "g": 0.2,
+   "b": 0.11,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Gray",
+   "r": 0.36,
+   "g": 0.36,
+   "b": 0.38,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Charcoal",
+   "r": 0.15,
+   "g": 0.15,
+   "b": 0.17,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Jeans",
+   "r": 0.14,
+   "g": 0.2,
+   "b": 0.32,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Uniform",
+   "r": 0.25,
+   "g": 0.32,
+   "b": 0.38,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Apron",
+   "r": 0.85,
+   "g": 0.84,
+   "b": 0.8,
+   "metallic": 0.0,
+   "smooth": 0.1,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Coat",
+   "r": 0.05,
+   "g": 0.05,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Beige",
+   "r": 0.6,
+   "g": 0.52,
+   "b": 0.4,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Stocking",
+   "r": 0.2,
+   "g": 0.17,
+   "b": 0.16,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Shoe_Black",
+   "r": 0.03,
+   "g": 0.03,
+   "b": 0.03,
+   "metallic": 0.0,
+   "smooth": 0.6,
+   "emission": 0
+  },
+  {
+   "name": "Shoe_Brown",
+   "r": 0.2,
+   "g": 0.11,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.5,
+   "emission": 0
+  },
+  {
+   "name": "Eye_White",
+   "r": 0.86,
+   "g": 0.84,
+   "b": 0.8,
+   "metallic": 0.0,
+   "smooth": 0.7,
+   "emission": 0
+  },
+  {
+   "name": "Eye_Pale",
+   "r": 0.55,
+   "g": 0.58,
+   "b": 0.6,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 0
+  },
+  {
+   "name": "Skin_Stubble",
+   "r": 0.56,
+   "g": 0.45,
+   "b": 0.39,
+   "metallic": 0.0,
+   "smooth": 0.15,
+   "emission": 0
+  },
+  {
+   "name": "Skin_Shadow",
+   "r": 0.7,
+   "g": 0.53,
+   "b": 0.45,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Lip",
+   "r": 0.55,
+   "g": 0.3,
+   "b": 0.3,
+   "metallic": 0.0,
+   "smooth": 0.4,
+   "emission": 0
+  },
+  {
+   "name": "Lip_Male",
+   "r": 0.58,
+   "g": 0.4,
+   "b": 0.36,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Glove_White",
+   "r": 0.9,
+   "g": 0.89,
+   "b": 0.86,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Glove_Yellow",
+   "r": 0.85,
+   "g": 0.66,
+   "b": 0.12,
+   "metallic": 0.0,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Vest",
+   "r": 0.04,
+   "g": 0.05,
+   "b": 0.1,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Red",
+   "r": 0.55,
+   "g": 0.08,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.4,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_NavyTie",
+   "r": 0.08,
+   "g": 0.1,
+   "b": 0.22,
+   "metallic": 0.0,
+   "smooth": 0.45,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Scarf",
+   "r": 0.36,
+   "g": 0.28,
+   "b": 0.4,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Cloth_Net",
+   "r": 0.3,
+   "g": 0.3,
+   "b": 0.3,
+   "metallic": 0.0,
+   "smooth": 0.1,
+   "emission": 0
+  },
+  {
+   "name": "Hair_White",
+   "r": 0.72,
+   "g": 0.7,
+   "b": 0.68,
+   "metallic": 0.0,
+   "smooth": 0.35,
+   "emission": 0
+  },
+  {
+   "name": "Shoe_Sneaker",
+   "r": 0.3,
+   "g": 0.32,
+   "b": 0.3,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Rubber_White",
+   "r": 0.86,
+   "g": 0.85,
+   "b": 0.82,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Vinyl_Red",
+   "r": 0.48,
+   "g": 0.08,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Vinyl_Cream",
+   "r": 0.8,
+   "g": 0.74,
+   "b": 0.6,
+   "metallic": 0.0,
+   "smooth": 0.45,
+   "emission": 0
+  },
+  {
+   "name": "Formica",
+   "r": 0.82,
+   "g": 0.8,
+   "b": 0.72,
+   "metallic": 0.0,
+   "smooth": 0.5,
+   "emission": 0
+  },
+  {
+   "name": "Steel",
+   "r": 0.62,
+   "g": 0.64,
+   "b": 0.66,
+   "metallic": 1.0,
+   "smooth": 0.7,
+   "emission": 0
+  },
+  {
+   "name": "Steel_Dark",
+   "r": 0.3,
+   "g": 0.31,
+   "b": 0.33,
+   "metallic": 0.9,
+   "smooth": 0.5,
+   "emission": 0
+  },
+  {
+   "name": "Neon_Red",
+   "r": 1.0,
+   "g": 0.2,
+   "b": 0.25,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 4.0
+  },
+  {
+   "name": "Neon_Blue",
+   "r": 0.3,
+   "g": 0.7,
+   "b": 1.0,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 3.5
+  },
+  {
+   "name": "Neon_Off",
+   "r": 0.35,
+   "g": 0.12,
+   "b": 0.14,
+   "metallic": 0.0,
+   "smooth": 0.6,
+   "emission": 0
+  },
+  {
+   "name": "Snow",
+   "r": 0.92,
+   "g": 0.93,
+   "b": 0.96,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0
+  },
+  {
+   "name": "Tile_Diner",
+   "r": 0.86,
+   "g": 0.86,
+   "b": 0.82,
+   "metallic": 0.0,
+   "smooth": 0.6,
+   "emission": 0
+  },
+  {
+   "name": "Truck_White",
+   "r": 0.8,
+   "g": 0.8,
+   "b": 0.78,
+   "metallic": 0.2,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Truck_Blue",
+   "r": 0.12,
+   "g": 0.22,
+   "b": 0.4,
+   "metallic": 0.2,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Tyre",
+   "r": 0.06,
+   "g": 0.06,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.25,
+   "emission": 0
+  },
+  {
+   "name": "Frost",
+   "r": 0.8,
+   "g": 0.86,
+   "b": 0.9,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Soup",
+   "r": 0.55,
+   "g": 0.25,
+   "b": 0.1,
+   "metallic": 0.0,
+   "smooth": 0.8,
+   "emission": 0
+  },
+  {
+   "name": "Emergency",
+   "r": 0.3,
+   "g": 1.0,
+   "b": 0.45,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 2.5
+  },
+  {
+   "name": "Velvet_Red",
+   "r": 0.42,
+   "g": 0.05,
+   "b": 0.08,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Velvet_Dark",
+   "r": 0.22,
+   "g": 0.04,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.25,
+   "emission": 0
+  },
+  {
+   "name": "Screen_White",
+   "r": 0.86,
+   "g": 0.86,
+   "b": 0.84,
+   "metallic": 0.0,
+   "smooth": 0.2,
+   "emission": 0.6
+  },
+  {
+   "name": "Projector",
+   "r": 0.28,
+   "g": 0.29,
+   "b": 0.3,
+   "metallic": 0.8,
+   "smooth": 0.55,
+   "emission": 0
+  },
+  {
+   "name": "Reel_Steel",
+   "r": 0.55,
+   "g": 0.56,
+   "b": 0.58,
+   "metallic": 0.9,
+   "smooth": 0.6,
+   "emission": 0
+  },
+  {
+   "name": "Film",
+   "r": 0.08,
+   "g": 0.07,
+   "b": 0.06,
+   "metallic": 0.0,
+   "smooth": 0.7,
+   "emission": 0
+  },
+  {
+   "name": "Marquee",
+   "r": 1.0,
+   "g": 0.8,
+   "b": 0.45,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 3.5
+  },
+  {
+   "name": "Marquee_Off",
+   "r": 0.35,
+   "g": 0.28,
+   "b": 0.18,
+   "metallic": 0.0,
+   "smooth": 0.5,
+   "emission": 0
+  },
+  {
+   "name": "Exit_Green",
+   "r": 0.25,
+   "g": 1.0,
+   "b": 0.4,
+   "metallic": 0.0,
+   "smooth": 0.9,
+   "emission": 2.5
+  },
+  {
+   "name": "Rope_Gold",
+   "r": 0.75,
+   "g": 0.58,
+   "b": 0.25,
+   "metallic": 0.8,
+   "smooth": 0.7,
+   "emission": 0
+  },
+  {
+   "name": "Poster",
+   "r": 0.7,
+   "g": 0.66,
+   "b": 0.58,
+   "metallic": 0.0,
+   "smooth": 0.3,
+   "emission": 0
+  },
+  {
+   "name": "Whiteboard",
+   "r": 0.92,
+   "g": 0.93,
+   "b": 0.92,
+   "metallic": 0.0,
+   "smooth": 0.75,
+   "emission": 0
+  }
+ ]
+}
