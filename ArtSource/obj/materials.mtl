@@ -1,0 +1,368 @@
+newmtl Wood_Dark
+Kd 0.2 0.11 0.07
+Ks 0.23 0.23 0.23
+Ns 90
+
+newmtl Wood_Mid
+Kd 0.4 0.24 0.13
+Ks 0.20 0.20 0.20
+Ns 80
+
+newmtl Wood_Light
+Kd 0.62 0.45 0.28
+Ks 0.17 0.17 0.17
+Ns 70
+
+newmtl Fabric_White
+Kd 0.82 0.8 0.74
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Fabric_Red
+Kd 0.42 0.06 0.07
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Fabric_Green
+Kd 0.1 0.22 0.16
+Ks 0.12 0.12 0.12
+Ns 50
+
+newmtl Fabric_Beige
+Kd 0.66 0.58 0.45
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Fabric_Gold
+Kd 0.62 0.48 0.22
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Leather_Brown
+Kd 0.28 0.15 0.08
+Ks 0.25 0.25 0.25
+Ns 100
+
+newmtl Leather_Black
+Kd 0.06 0.05 0.05
+Ks 0.28 0.28 0.28
+Ns 110
+
+newmtl Metal_Brass
+Kd 0.78 0.6 0.28
+Ks 0.33 0.33 0.33
+Ns 130
+
+newmtl Metal_Bronze
+Kd 0.45 0.28 0.14
+Ks 0.28 0.28 0.28
+Ns 110
+
+newmtl Metal_Dark
+Kd 0.12 0.12 0.13
+Ks 0.23 0.23 0.23
+Ns 90
+
+newmtl Metal_Chrome
+Kd 0.75 0.76 0.78
+Ks 0.40 0.40 0.40
+Ns 160
+
+newmtl Metal_Green
+Kd 0.2 0.27 0.24
+Ks 0.17 0.17 0.17
+Ns 70
+
+newmtl Paper
+Kd 0.9 0.87 0.78
+Ks 0.03 0.03 0.03
+Ns 10
+
+newmtl Paper_Old
+Kd 0.78 0.7 0.52
+Ks 0.03 0.03 0.03
+Ns 10
+
+newmtl Plastic_Black
+Kd 0.04 0.04 0.04
+Ks 0.30 0.30 0.30
+Ns 120
+
+newmtl Plastic_Cream
+Kd 0.8 0.76 0.66
+Ks 0.25 0.25 0.25
+Ns 100
+
+newmtl Ceramic_White
+Kd 0.88 0.88 0.85
+Ks 0.38 0.38 0.38
+Ns 150
+
+newmtl Ceramic_Teal
+Kd 0.15 0.35 0.36
+Ks 0.35 0.35 0.35
+Ns 140
+
+newmtl Plant_Green
+Kd 0.12 0.3 0.12
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Plant_Dark
+Kd 0.06 0.18 0.08
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Soil
+Kd 0.15 0.1 0.06
+Ks 0.03 0.03 0.03
+Ns 10
+
+newmtl LampShade
+Kd 0.95 0.8 0.55
+Ks 0.05 0.05 0.05
+Ns 20
+Ke 0.85 0.72 0.50
+
+newmtl Bulb
+Kd 1.0 0.85 0.6
+Ks 0.45 0.45 0.45
+Ns 180
+Ke 3.00 2.55 1.80
+
+newmtl Glass
+Kd 0.1 0.13 0.15
+Ks 0.47 0.47 0.47
+Ns 190
+
+newmtl Mirror
+Kd 0.55 0.58 0.6
+Ks 0.47 0.47 0.47
+Ns 190
+
+newmtl Book_Red
+Kd 0.4 0.08 0.06
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Book_Blue
+Kd 0.08 0.14 0.3
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Book_Green
+Kd 0.1 0.24 0.12
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Book_Brown
+Kd 0.35 0.22 0.1
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Towel
+Kd 0.86 0.85 0.8
+Ks 0.03 0.03 0.03
+Ns 10
+
+newmtl Blood_Dry
+Kd 0.22 0.03 0.02
+Ks 0.20 0.20 0.20
+Ns 80
+
+newmtl Rubber
+Kd 0.08 0.08 0.08
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Screen
+Kd 0.1 0.25 0.18
+Ks 0.45 0.45 0.45
+Ns 180
+Ke 0.12 0.30 0.22
+
+newmtl Skin_Light
+Kd 0.86 0.68 0.56
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Skin_Mid
+Kd 0.76 0.57 0.44
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Skin_Pale
+Kd 0.82 0.78 0.74
+Ks 0.12 0.12 0.12
+Ns 50
+
+newmtl Hair_Black
+Kd 0.03 0.03 0.03
+Ks 0.23 0.23 0.23
+Ns 90
+
+newmtl Hair_Brown
+Kd 0.13 0.08 0.05
+Ks 0.20 0.20 0.20
+Ns 80
+
+newmtl Hair_Gray
+Kd 0.42 0.4 0.38
+Ks 0.17 0.17 0.17
+Ns 70
+
+newmtl Eye_Dark
+Kd 0.02 0.02 0.02
+Ks 0.45 0.45 0.45
+Ns 180
+
+newmtl Cloth_Navy
+Kd 0.06 0.08 0.16
+Ks 0.12 0.12 0.12
+Ns 50
+
+newmtl Cloth_Shirt
+Kd 0.86 0.86 0.84
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Cloth_Tie
+Kd 0.35 0.05 0.08
+Ks 0.20 0.20 0.20
+Ns 80
+
+newmtl Cloth_Brown
+Kd 0.32 0.2 0.11
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Cloth_Gray
+Kd 0.36 0.36 0.38
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Cloth_Charcoal
+Kd 0.15 0.15 0.17
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Cloth_Jeans
+Kd 0.14 0.2 0.32
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Cloth_Uniform
+Kd 0.25 0.32 0.38
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Cloth_Apron
+Kd 0.85 0.84 0.8
+Ks 0.05 0.05 0.05
+Ns 20
+
+newmtl Cloth_Coat
+Kd 0.05 0.05 0.06
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Cloth_Beige
+Kd 0.6 0.52 0.4
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Stocking
+Kd 0.2 0.17 0.16
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Shoe_Black
+Kd 0.03 0.03 0.03
+Ks 0.30 0.30 0.30
+Ns 120
+
+newmtl Shoe_Brown
+Kd 0.2 0.11 0.06
+Ks 0.25 0.25 0.25
+Ns 100
+
+newmtl Eye_White
+Kd 0.86 0.84 0.8
+Ks 0.35 0.35 0.35
+Ns 140
+
+newmtl Eye_Pale
+Kd 0.55 0.58 0.6
+Ks 0.45 0.45 0.45
+Ns 180
+
+newmtl Skin_Stubble
+Kd 0.56 0.45 0.39
+Ks 0.07 0.07 0.07
+Ns 30
+
+newmtl Skin_Shadow
+Kd 0.7 0.53 0.45
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Lip
+Kd 0.55 0.3 0.3
+Ks 0.20 0.20 0.20
+Ns 80
+
+newmtl Lip_Male
+Kd 0.58 0.4 0.36
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Glove_White
+Kd 0.9 0.89 0.86
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Glove_Yellow
+Kd 0.85 0.66 0.12
+Ks 0.28 0.28 0.28
+Ns 110
+
+newmtl Cloth_Vest
+Kd 0.04 0.05 0.1
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Cloth_Red
+Kd 0.55 0.08 0.08
+Ks 0.20 0.20 0.20
+Ns 80
+
+newmtl Cloth_NavyTie
+Kd 0.08 0.1 0.22
+Ks 0.23 0.23 0.23
+Ns 90
+
+newmtl Cloth_Scarf
+Kd 0.36 0.28 0.4
+Ks 0.10 0.10 0.10
+Ns 40
+
+newmtl Cloth_Net
+Kd 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 20
+
+newmtl Hair_White
+Kd 0.72 0.7 0.68
+Ks 0.17 0.17 0.17
+Ns 70
+
+newmtl Shoe_Sneaker
+Kd 0.3 0.32 0.3
+Ks 0.15 0.15 0.15
+Ns 60
+
+newmtl Rubber_White
+Kd 0.86 0.85 0.82
+Ks 0.15 0.15 0.15
+Ns 60
+
