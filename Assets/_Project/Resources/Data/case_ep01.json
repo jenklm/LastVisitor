@@ -1,0 +1,2505 @@
+{
+ "caseId": "ep01",
+ "title": "마지막 체크인",
+ "subtitle": "호텔 루멘",
+ "introText": "발신인 없는 초대장.\n날짜, 주소, 그리고 한 문장.\n\n<size=48>\"마지막 방문자가 되어 주세요.\"</size>",
+ "items": [
+  {
+   "id": "H00",
+   "type": "evidence",
+   "title": "피해자의 상태",
+   "person": "victim",
+   "time": "21:12",
+   "summary": "강도윤은 책상 옆에 쓰러져 있다. 뒤통수에 둔기로 맞은 상처. 몸이 아직 따뜻하다.",
+   "detail": "사망한 지 얼마 되지 않았다. 둔탁한 소리가 들린 21:12 무렵과 맞아떨어진다.\n상처는 둥글고 묵직한 물체에 의한 것으로 보인다. 칼이나 독의 흔적은 없다.",
+   "image": "thumb_H00"
+  },
+  {
+   "id": "H01",
+   "type": "evidence",
+   "title": "전자 키 로그 출력물",
+   "person": "manager",
+   "summary": "프런트 단말기에서 출력한 2층 객실 출입 기록. 한 줄이 지워져 있다.",
+   "detail": "[호텔 루멘 전자 키 로그 — 2층]\n\n20:31   201   객실 키 (신규 발급)\n20:50   203   객실 키 (투숙객)\n21:05   ----   ------------------\n\n※ 21:17  관리자 계정(HAN_SJ)으로 1건 수정됨\n\n관리자 계정을 쓰는 사람은 지배인뿐이다.",
+   "image": "thumb_H01",
+   "time": ""
+  },
+  {
+   "id": "H02",
+   "type": "evidence",
+   "title": "피해자의 메모",
+   "person": "victim",
+   "summary": "203호 책상 위 수첩. 지배인의 이름과 98년 계약서가 적혀 있다.",
+   "detail": "― 한 지배인. 98년 매매계약서.\n― 원본 / 사본 양도인 서명 불일치 → 위조?\n― 사본 보관자: H.S.J\n― 내일 오전 법무팀에 공개. 그 전에 본인 해명 들을 것.\n\n(마지막 줄에 밑줄이 두 번 그어져 있다.)",
+   "image": "thumb_H02",
+   "time": ""
+  },
+  {
+   "id": "H03",
+   "type": "evidence",
+   "title": "비어 있는 장식장 자국",
+   "person": "",
+   "summary": "203호 선반의 먼지 위에 둥근 자국. 무언가 놓여 있던 자리만 깨끗하다.",
+   "detail": "지름 13cm 정도의 둥근 받침이 놓였던 자국이다.\n다른 객실이라면 이 자리에 무엇이 있었을까?",
+   "image": "thumb_H03",
+   "time": ""
+  },
+  {
+   "id": "H04",
+   "type": "evidence",
+   "title": "1998년 매매계약서 사본 2부",
+   "person": "manager",
+   "summary": "사무실 서랍 속 계약서 사본 두 장. 같은 문서인데 양도인 서명의 획이 다르다.",
+   "detail": "호텔 루멘 부동산 매매계약서 (1998. 11. 3.)\n\n두 사본은 날짜·조항이 모두 같다. 그러나 양도인 서명의 마지막 획이 서로 다르다. 한 장은 덧그린 흔적이 있다.\n\n여백에 연필 메모: 「H.S.J 보관 — 외부 반출 금지」",
+   "image": "thumb_H04",
+   "time": ""
+  },
+  {
+   "id": "H06",
+   "type": "evidence",
+   "title": "각인된 은색 라이터",
+   "person": "guest",
+   "time": "21:06",
+   "summary": "프런트 금고 앞 바닥에 떨어져 있던 라이터. 'T.O.' 이니셜이 새겨져 있다.",
+   "detail": "윤태오(Yoon Tae-O)의 이니셜과 같다.\n금고 다이얼 주변에는 새 긁힌 자국이 있다. 누군가 금고를 억지로 열려 한 것 같다.",
+   "image": "thumb_H06"
+  },
+  {
+   "id": "H07",
+   "type": "evidence",
+   "title": "박미정의 근무일지",
+   "person": "cleaner",
+   "summary": "린넨실 카트 위의 손글씨 일지. 오늘 밤 지배인의 움직임이 적혀 있다.",
+   "detail": "[근무일지 — 박미정]\n\n19:30  2층 린넨 교체 완료\n20:42  마스터키 보관함 — 지배인님이 가져가심 (203 점검?)\n20:55  203호 강 선생님 수건 요청 (전화)\n21:10  라운지 정리\n21:15  비상계단에서 지배인님 마주침. 마스터키를 들고 내려가심. 얼굴이 하얬음.\n21:20  203 수건 전달 —\n\n(마지막 줄은 글씨가 심하게 흔들려 있다.)\n\n지배인은 이 일지의 존재를 몰랐을 것이다.",
+   "image": "thumb_H07",
+   "time": ""
+  },
+  {
+   "id": "H08",
+   "type": "evidence",
+   "title": "수건에 싸인 청동 장식품",
+   "person": "manager",
+   "summary": "프런트 뒤 분실물 서랍 안. 수건에 싸인 청동 등대 장식품, 받침에 검붉은 얼룩.",
+   "detail": "받침의 지름이 203호 선반에 남은 자국과 같다.\n분실물 서랍은 프런트 안쪽에 있다. 손님이 드나들 수 있는 곳이 아니다.",
+   "image": "thumb_H08",
+   "time": ""
+  },
+  {
+   "id": "H09",
+   "type": "evidence",
+   "title": "복도의 단체 사진",
+   "person": "stranger",
+   "summary": "1998년 호텔 루멘 직원 단체 사진. 처음엔 네 명이었다. 지금은 다섯 명이다.",
+   "detail": "사진 가장 오른쪽에 창백한 남자가 서 있다. 검은 코트. 복도에서 마주친 그 사람이다.\n1998년의 사진인데, 그는 지금과 똑같은 얼굴이다.",
+   "image": "thumb_H09",
+   "time": ""
+  },
+  {
+   "id": "H10",
+   "type": "world",
+   "title": "존재하지 않는 투숙객 명부",
+   "person": "stranger",
+   "summary": "새로 나타난 방의 낡은 명부. 체크인 기록이 없는 손님들의 이름이 적혀 있다.",
+   "detail": "[미등록 투숙객 명부]\n\n1987. ―   이현\n1998. ―   이현\n2009. ―   이현\n…\n\n그리고 마지막 줄, 낯익은 필체로 내 이름이 적혀 있다.\n체크인: 오늘.   체크아웃: (공란)",
+   "image": "thumb_H10",
+   "time": ""
+  },
+  {
+   "id": "N01",
+   "type": "evidence",
+   "title": "호텔 매각 기사",
+   "person": "victim",
+   "summary": "라운지의 신문. 호텔 루멘 매각과 인수사 측 강도윤 이사에 관한 기사.",
+   "detail": "〈30여 년 역사 '호텔 루멘', 오늘 밤 마지막 영업〉\n\n…인수사 측 실사 책임자 강도윤 이사는 \"과거 거래의 권리관계까지 철저히 검증하겠다\"고 밝혔다. 1998년 소유권 이전 당시의 일부 서류에 대해서는 \"확인 중\"이라고만 답했다…",
+   "image": "thumb_N01",
+   "time": ""
+  },
+  {
+   "id": "T_M1",
+   "type": "testimony",
+   "title": "지배인: \"9시부터 로비에 있었다\"",
+   "person": "manager",
+   "time": "21:00",
+   "summary": "한서진은 21시부터 사건이 날 때까지 프런트를 떠난 적이 없다고 말한다.",
+   "detail": "\"저는 9시부터 줄곧 이 프런트에 있었습니다. 마감 정리를 하고 있었죠.\"",
+   "image": "portrait_manager"
+  },
+  {
+   "id": "T_Y1",
+   "type": "testimony",
+   "title": "윤태오: \"방에서 자고 있었다\"",
+   "person": "guest",
+   "time": "21:00",
+   "summary": "윤태오는 21시 이후 202호에서 잠들어 있었다고 말한다.",
+   "detail": "\"9시 넘어서는 내 방에서 잤어요. 술 한잔하고. 아무 소리도 못 들었어.\"",
+   "image": "portrait_guest"
+  },
+  {
+   "id": "T_Y2",
+   "type": "testimony",
+   "title": "윤태오: \"21:06, 로비엔 아무도 없었다\"",
+   "person": "guest",
+   "time": "21:06",
+   "summary": "라이터를 보이자 윤태오가 털어놓았다. 금고를 열려고 프런트에 갔을 때 지배인은 없었다.",
+   "detail": "\"강도윤이 금고에 맡긴 차용증, 그거 빼려고 갔어요. 9시 6분쯤. 근데 로비엔 아무도 없었어. 지배인도.\"\n\"맹세코 203호엔 안 갔어요!\"",
+   "image": "portrait_guest"
+  },
+  {
+   "id": "T_C1",
+   "type": "testimony",
+   "title": "박미정: 수건을 갖다주다 발견",
+   "person": "cleaner",
+   "time": "21:20",
+   "summary": "박미정은 수건을 전달하러 갔다가 문이 열려 있어 들어갔고, 시신을 발견했다.",
+   "detail": "\"수건을 갖다드리려고 갔는데 문이 살짝 열려 있었어요. 그래서 들어가 봤더니…\"",
+   "image": "portrait_cleaner"
+  },
+  {
+   "id": "T_C2",
+   "type": "testimony",
+   "title": "박미정: \"21:15 비상계단에서 지배인을 봤다\"",
+   "person": "cleaner",
+   "time": "21:15",
+   "summary": "박미정은 21:15 비상계단에서 마스터키를 든 지배인과 마주쳤다고 털어놓았다.",
+   "detail": "\"9시 15분쯤 비상계단에서 지배인님을 마주쳤어요. 손에 마스터키를 들고 계셨고요.\"\n\"퇴직금 정산을 지배인님이 하시니까… 무서워서 말을 못 했어요.\"",
+   "image": "portrait_cleaner"
+  },
+  {
+   "id": "T_S1",
+   "type": "testimony",
+   "title": "이현: \"여긴 기록된 것만 남아요\"",
+   "person": "stranger",
+   "summary": "정체불명의 남자, 이현의 말. 아무도 그를 기억하지 못한다.",
+   "detail": "\"이 호텔은 오늘 밤 사라져요. 남는 건 기록뿐이죠. …당신도.\"",
+   "image": "portrait_stranger",
+   "time": ""
+  },
+  {
+   "id": "W1",
+   "type": "experience",
+   "title": "목격: 지배인이 203호로 들어갔다",
+   "person": "manager",
+   "time": "21:05",
+   "summary": "21:05, 지배인이 비상계단 문으로 나와 203호에 노크하고 들어가는 것을 직접 봤다.",
+   "detail": "분명히 봤다. 지배인은 손에 열쇠 꾸러미를 들고 있었다.",
+   "image": ""
+  },
+  {
+   "id": "W2",
+   "type": "experience",
+   "title": "목격: 203호 안의 두 목소리",
+   "person": "victim",
+   "time": "21:08",
+   "summary": "21:08 무렵, 203호 문 너머에서 두 남자가 언성을 높이는 소리를 들었다.",
+   "detail": "한 사람은 강도윤이었다. 다른 하나는 낮고 침착한 목소리였다.",
+   "image": ""
+  },
+  {
+   "id": "W3",
+   "type": "experience",
+   "title": "목격: 비어 있던 프런트",
+   "person": "manager",
+   "time": "21:06",
+   "summary": "21:06 무렵, 로비 프런트에는 아무도 없었다. 지배인은 자리에 없었다.",
+   "detail": "벨을 눌러도 아무도 나오지 않았다.",
+   "image": ""
+  },
+  {
+   "id": "W4",
+   "type": "experience",
+   "title": "기억: 201호의 청동 등대",
+   "person": "",
+   "time": "20:40",
+   "summary": "내 객실(201호)에도 청동 등대 장식품이 있었다. 모든 객실에 하나씩 있다고 한다.",
+   "detail": "생각보다 훨씬 무거웠다. 받침은 둥글고, 지름은 손바닥만 하다.",
+   "image": "thumb_W4"
+  },
+  {
+   "id": "W5",
+   "type": "experience",
+   "title": "목격: 윤태오와 강도윤의 언쟁",
+   "person": "guest",
+   "time": "20:35",
+   "summary": "20:35, 2층 복도에서 윤태오와 강도윤이 돈 문제로 다투는 것을 봤다.",
+   "detail": "강도윤: \"기한은 이번 주까지라고 했을 텐데요.\"\n윤태오: \"…두고 봐. 당신 뜻대로 다 될 것 같아?\"",
+   "image": ""
+  },
+  {
+   "id": "W6",
+   "type": "experience",
+   "title": "목격: 프런트 앞의 윤태오",
+   "person": "guest",
+   "time": "21:06",
+   "summary": "21:06, 빈 프런트 앞에서 윤태오가 서성이고 있었다.",
+   "detail": "\"지배인? 아까부터 안 보이던데.\" 그는 금고 쪽을 힐끔거렸다.",
+   "image": ""
+  },
+  {
+   "id": "D1",
+   "type": "deduction",
+   "title": "추론: 지배인의 알리바이는 거짓이다",
+   "person": "manager",
+   "summary": "21시부터 로비에 있었다는 지배인의 말은, 그 시각 로비가 비어 있었다는 기록·목격과 정면으로 모순된다.",
+   "detail": "한서진은 21:05~21:15 사이 프런트에 없었다. 그는 그 시간에 어디에 있었는가?",
+   "time": "",
+   "image": ""
+  },
+  {
+   "id": "D2",
+   "type": "deduction",
+   "title": "추론: 출입 기록은 지배인 계정으로 지워졌다",
+   "person": "manager",
+   "summary": "21:05의 출입 기록은 21:17에 관리자 계정으로 삭제되었다. 누군가 203호 출입을 숨기려 했다.",
+   "detail": "지워진 시각은 21:05 — 목격·일지가 가리키는, 지배인이 203호로 향한 시각과 같다.",
+   "time": "",
+   "image": ""
+  },
+  {
+   "id": "D3",
+   "type": "deduction",
+   "title": "추론: 지배인에게는 살해 동기가 있다",
+   "person": "manager",
+   "summary": "강도윤은 98년 계약서 위조를 내일 공개하려 했다. 위조된 사본의 보관자는 한서진이다.",
+   "detail": "공개되면 한서진은 모든 것을 잃는다. 오늘 밤이 그것을 막을 마지막 기회였다.",
+   "time": "",
+   "image": ""
+  },
+  {
+   "id": "D4",
+   "type": "deduction",
+   "title": "추론: 흉기는 객실의 청동 장식품이다",
+   "person": "",
+   "summary": "203호 선반에서 사라진 것은 청동 등대 장식품이다. 둥글고 묵직한 받침은 상처와도 맞는다.",
+   "detail": "그 장식품은 프런트 뒤, 손님이 들어갈 수 없는 곳에서 발견되었다.",
+   "time": "",
+   "image": ""
+  },
+  {
+   "id": "D5",
+   "type": "deduction",
+   "title": "추론: 윤태오는 거짓말을 했다 — 하지만",
+   "person": "guest",
+   "summary": "윤태오는 방에서 잤다고 했지만 21:06 프런트에 있었다. 다만 그 시각 203호에는 지배인이 있었다.",
+   "detail": "그가 숨긴 것은 금고 절도 미수다. 살인과는 시간이 맞지 않는다.",
+   "time": "",
+   "image": ""
+  }
+ ],
+ "npcs": [
+  {
+   "id": "manager",
+   "name": "한서진",
+   "role": "호텔 지배인",
+   "age": "38세",
+   "presentDefault": "그건 잘 모르겠군요.",
+   "profile": "호텔 루멘에서 스무 해 넘게 일한 지배인. 침착하고 예의 바르다. 객실 열쇠와 출입 기록을 관리한다.\n사건 이후에도 이상할 만큼 차분하다."
+  },
+  {
+   "id": "guest",
+   "name": "윤태오",
+   "role": "장기 투숙객 (202호)",
+   "age": "35세",
+   "presentDefault": "그게 뭐요. 나랑 상관없어.",
+   "profile": "호텔에 오래 머물고 있는 손님. 감정적이다. 피해자와 돈 문제로 공개적으로 다퉜다."
+  },
+  {
+   "id": "cleaner",
+   "name": "박미정",
+   "role": "청소 직원",
+   "age": "51세",
+   "presentDefault": "그건… 잘 모르겠어요.",
+   "profile": "이십 년째 호텔 청소를 맡고 있다. 호텔 구조를 누구보다 잘 안다. 뭐든 수첩에 적어 두는 버릇이 있다.\n시신의 첫 발견자."
+  },
+  {
+   "id": "stranger",
+   "name": "이현",
+   "role": "정체불명의 투숙객",
+   "age": "29세(?)",
+   "presentDefault": "그건 당신이 더 잘 알잖아요.",
+   "profile": "체크인 기록이 없다. 다른 사람들은 그를 기억하지 못한다.\n검은 코트를 입고, 늘 복도 끝에 서 있다."
+  },
+  {
+   "id": "victim",
+   "name": "강도윤",
+   "role": "피해자 · 인수사 실사 책임자 (203호)",
+   "age": "42세",
+   "presentDefault": "…",
+   "profile": "호텔 루멘을 인수하는 개발회사의 이사. 소유권 이전 실사를 위해 묵고 있었다. 과거 계약 서류를 조사하던 중이었다."
+  }
+ ],
+ "topics": [
+  {
+   "id": "m_checkin",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase=Arrival",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "어서 오십시오, 호텔 루멘입니다. 비가 많이 오는군요."
+    },
+    {
+     "s": "narr",
+     "t": "초대장을 내밀자, 지배인은 한참 동안 그것을 들여다본다."
+    },
+    {
+     "s": "manager",
+     "t": "…초대장을 갖고 오셨군요. 예, 준비되어 있습니다. 201호입니다."
+    },
+    {
+     "s": "manager",
+     "t": "오늘이 저희 호텔의 마지막 영업일이라 손님이 많지 않습니다. 엘리베이터는 왼편에 있습니다."
+    },
+    {
+     "s": "manager",
+     "t": "필요한 게 있으면 언제든 프런트로 오십시오. 저는 늘 여기 있으니까요."
+    }
+   ],
+   "effects": [
+    "beat:B01"
+   ]
+  },
+  {
+   "id": "m_greet_pre",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase=PreIncident",
+   "auto": true,
+   "once": false,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "불편한 점은 없으십니까?"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_hotel",
+   "npc": "manager",
+   "label": "호텔에 대해",
+   "cond": "phase=PreIncident",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "1987년에 문을 열었습니다. 저는 막내 시절부터 이곳에서 일했지요."
+    },
+    {
+     "s": "manager",
+     "t": "내일이면 새 주인에게 넘어갑니다. 아마 허물겠지요. …아쉽지는 않습니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_guests",
+   "npc": "manager",
+   "label": "다른 손님들",
+   "cond": "phase=PreIncident",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "203호 강도윤 씨는 인수사 측 분입니다. 실사 때문에 오셨죠. 서류를 아주 꼼꼼히 보십니다."
+    },
+    {
+     "s": "manager",
+     "t": "202호 윤태오 씨는 장기 투숙객이시고, 청소는 박미정 여사님이 맡고 계십니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_stranger",
+   "npc": "manager",
+   "label": "검은 코트의 남자",
+   "cond": "flag:met_stranger",
+   "auto": false,
+   "once": false,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "검은 코트요? 오늘 투숙객은 손님을 포함해 세 분뿐입니다."
+    },
+    {
+     "s": "manager",
+     "t": "…피곤하신 모양입니다. 비 오는 밤에는 복도 그림자가 길어지지요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_after",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "…무슨 일이십니까. 경찰이 오기 전까지는 제가 이 호텔의 책임자입니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_greet_inv",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation&flag:topic:m_after",
+   "auto": true,
+   "once": false,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "더 물으실 게 있습니까?"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_alibi",
+   "npc": "manager",
+   "label": "사건 당시 어디에 있었나요?",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "저는 9시부터 줄곧 이 프런트에 있었습니다. 마감 정리를 하고 있었죠."
+    },
+    {
+     "s": "manager",
+     "t": "자리를 비운 적은 없습니다. 손님들께서 언제 찾으실지 모르니까요."
+    }
+   ],
+   "effects": [
+    "give:T_M1"
+   ]
+  },
+  {
+   "id": "m_victim",
+   "npc": "manager",
+   "label": "피해자에 대해",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "강도윤 씨는 꼼꼼한 분이셨습니다. 과거 서류까지 하나하나 들여다보셨죠."
+    },
+    {
+     "s": "manager",
+     "t": "원한을 살 만한 분이었냐고요? …윤태오 씨와 다투시는 건 저도 봤습니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_keys",
+   "npc": "manager",
+   "label": "객실 출입 기록",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "전자 키 로그 말씀이시군요. 프런트 단말기에서 출력하실 수 있습니다."
+    },
+    {
+     "s": "manager",
+     "t": "보시면 아시겠지만, 그 시각 203호에 드나든 사람은 강도윤 씨 본인뿐입니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_office",
+   "npc": "manager",
+   "label": "사무실을 봐도 될까요?",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "…직원 사무실 말씀입니까. 잠그지는 않았습니다만, 보실 만한 건 없을 겁니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_p_log",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H01|D2",
+   "priority": 1,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "…기록 수정 표시요? 마감 때 오류가 난 기록을 정리했을 뿐입니다."
+    },
+    {
+     "s": "manager",
+     "t": "관리자 계정은 저만 씁니다. 그게 무엇을 증명하죠?"
+    }
+   ],
+   "effects": [
+    "flag:m_pressed_log"
+   ]
+  },
+  {
+   "id": "m_p_w1",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "W1",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "제가 203호에요? 잘못 보셨겠지요. 복도 조명이 어둡습니다."
+    },
+    {
+     "s": "narr",
+     "t": "그의 손가락이 카운터를 한 번 두드리다 멈췄다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_p_empty",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "W3|W6|T_Y2|D1",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "잠깐 화장실에 다녀왔을지도 모르지요. 그게 그렇게 중요합니까?"
+    },
+    {
+     "s": "player",
+     "t": "\"줄곧 프런트에 있었다\"고 하셨잖아요."
+    },
+    {
+     "s": "manager",
+     "t": "…말꼬리를 잡으시는군요."
+    }
+   ],
+   "effects": [
+    "flag:m_alibi_shaken"
+   ]
+  },
+  {
+   "id": "m_p_cleaner",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "T_C2|H07",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "박 여사님이 그렇게 말했습니까? 나이가 드셔서 착각하신 겁니다."
+    },
+    {
+     "s": "manager",
+     "t": "그분 퇴직금 정산이 아직 남아 있다는 건… 아시는지 모르겠군요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_p_contract",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H04|D3",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "…그 서류를 어디서 찾으셨습니까. 그건 호텔 내부 문서입니다."
+    },
+    {
+     "s": "manager",
+     "t": "98년 일은 저도 잘 모릅니다. 그때 저는 막내 직원이었으니까요."
+    },
+    {
+     "s": "narr",
+     "t": "연필 메모의 'H.S.J'를 가리키자, 그는 대답하지 않았다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_p_memo",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H02",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "제 이름이요? 인수 과정에서 이것저것 물어보셨으니 메모하셨겠지요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_p_weapon",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H08|D4",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "narr",
+     "t": "지배인의 눈이 아주 잠깐 흔들렸다."
+    },
+    {
+     "s": "manager",
+     "t": "분실물 서랍은… 누구나 열 수 있습니다. 프런트가 비어 있을 때라면."
+    },
+    {
+     "s": "player",
+     "t": "방금, 프런트를 비운 적이 없다고 하지 않았나요?"
+    },
+    {
+     "s": "manager",
+     "t": "……"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "m_p_lighter",
+   "npc": "manager",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H06",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "manager",
+     "t": "윤태오 씨 라이터군요. 금고 앞에서요? 그분이 왜 거기에…"
+    },
+    {
+     "s": "manager",
+     "t": "그분께 직접 물어보시는 게 좋겠습니다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_frontdesk",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase=PreIncident&flag:beat_B04",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "…뭐예요. 지배인 찾으러 왔어요? 아까부터 아무도 없어요."
+    },
+    {
+     "s": "guest",
+     "t": "벨을 몇 번이나 눌렀는데. 이 호텔은 마지막 날까지 이 모양이야."
+    },
+    {
+     "s": "narr",
+     "t": "그는 프런트 안쪽의 금고를 힐끔 보더니 시선을 돌렸다."
+    }
+   ],
+   "effects": [
+    "give:W6",
+    "give:W3"
+   ]
+  },
+  {
+   "id": "g_pre_money",
+   "npc": "guest",
+   "label": "아까 다툰 일",
+   "cond": "phase=PreIncident&has:W5",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "엿들었으면 알겠네. 돈 문제예요. 남의 일에 신경 끄시죠."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_after",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "난 아무것도 안 했어요. 다툰 거? 그건… 그냥 말싸움이었다고."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_alibi",
+   "npc": "guest",
+   "label": "사건 당시 어디에?",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "9시 넘어서는 내 방에서 잤어요. 술 한잔하고. 아무 소리도 못 들었어."
+    }
+   ],
+   "effects": [
+    "give:T_Y1"
+   ]
+  },
+  {
+   "id": "g_victim",
+   "npc": "guest",
+   "label": "피해자와의 관계",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "…빌린 돈이 좀 있었어요. 갚으려고 했다고. 근데 그 인간이 기한을 안 줬어."
+    },
+    {
+     "s": "guest",
+     "t": "차용증까지 써 줬는데. 그걸 아예 금고에 맡겨 놓더라고."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_stranger",
+   "npc": "guest",
+   "label": "검은 코트의 남자",
+   "cond": "flag:met_stranger",
+   "auto": false,
+   "once": false,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "그런 놈 없었어요. 이 호텔 손님은 나랑 강도윤, 그리고 당신뿐이었어."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_p_lighter",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H06|W6",
+   "priority": 2,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "……그래. 프런트에 갔었어요."
+    },
+    {
+     "s": "guest",
+     "t": "강도윤이 금고에 맡긴 차용증, 그거 빼려고. 9시 6분쯤이었나."
+    },
+    {
+     "s": "guest",
+     "t": "근데 금고는 안 열리고, 로비엔 아무도 없었어. 지배인도. 벨을 눌러도 아무도 안 나오더라고."
+    },
+    {
+     "s": "guest",
+     "t": "맹세코 203호엔 안 갔어요! 금고 하나 못 여는 놈이 사람을 죽이겠어?"
+    }
+   ],
+   "effects": [
+    "give:T_Y2",
+    "flag:yoon_confessed"
+   ]
+  },
+  {
+   "id": "g_p_w5",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "W5",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "그래요, 싸웠어요. 하지만 그 사람 죽일 만큼 미친놈은 아니야."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_p_alibi_y",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation&has:T_Y2",
+   "auto": false,
+   "once": true,
+   "present": "T_M1",
+   "priority": 1,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "로비에 계속 있었다고? 웃기네. 내가 갔을 땐 아무도 없었는데."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_p_alibi_n",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation&!has:T_Y2",
+   "auto": false,
+   "once": true,
+   "present": "T_M1",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "지배인이 그렇게 말했어요? …뭐, 그런가 보죠."
+    },
+    {
+     "s": "narr",
+     "t": "그는 뭔가 말하려다 입을 다물었다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_p_weapon",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H03|H08|D4|W4",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "장식품? 객실마다 하나씩 있는 그 등대? 그게 왜요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "g_p_contract",
+   "npc": "guest",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H04|H02|D3",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "guest",
+     "t": "계약서? 그런 건 몰라요. …근데 강도윤이 지배인한테 뭔가 캐묻는 건 본 적 있어."
+    },
+    {
+     "s": "guest",
+     "t": "어제 로비에서. 지배인 얼굴이 하얗게 질리더라고."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_pre",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase<Incident",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "어머, 새 손님이시네. 하필 마지막 날 오셨어요. 비가 그치질 않네요…"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_hotel",
+   "npc": "cleaner",
+   "label": "이 호텔에서 오래 일하셨나요?",
+   "cond": "phase<Incident",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "벌써 이십 년이에요. 계단 하나, 문고리 하나까지 다 알아요."
+    },
+    {
+     "s": "cleaner",
+     "t": "지배인님이요? …꼼꼼하신 분이죠. 아주."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_paper",
+   "npc": "cleaner",
+   "label": "라운지의 신문",
+   "cond": "phase<Incident",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "오늘 아침 신문이에요. 우리 호텔 기사가 났더라고요. 203호 손님 얘기도요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_after",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "제가… 수건을 갖다드리려고 갔는데, 문이 살짝 열려 있었어요. 그래서…"
+    }
+   ],
+   "effects": [
+    "give:T_C1"
+   ]
+  },
+  {
+   "id": "c_towel",
+   "npc": "cleaner",
+   "label": "수건은 언제 부탁받았나요?",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "아홉 시 조금 전에요. 프런트로 전화가… 아니, 제가 직접 받았던가. 정신이 없어서."
+    },
+    {
+     "s": "cleaner",
+     "t": "적어 놓은 게 있을 거예요. 전 뭐든 일지에 적거든요. 린넨실 카트 위에 있을 텐데…"
+    }
+   ],
+   "effects": [
+    "flag:hint_worklog"
+   ]
+  },
+  {
+   "id": "c_manager",
+   "npc": "cleaner",
+   "label": "그 시각 지배인은?",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "지배인님은… 로비에 계셨겠죠. 늘 그러시니까."
+    },
+    {
+     "s": "narr",
+     "t": "그녀는 눈을 마주치지 않았다."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_stranger",
+   "npc": "cleaner",
+   "label": "검은 코트의 남자",
+   "cond": "flag:met_stranger",
+   "auto": false,
+   "once": false,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "검은 코트요? …아뇨, 못 봤어요."
+    },
+    {
+     "s": "cleaner",
+     "t": "그런데 이상하네요. 요즘 자꾸 누가 복도 끝에 서 있는 것 같아서."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_p_log",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase>=Investigation&!has:T_C2",
+   "auto": false,
+   "once": true,
+   "present": "H07",
+   "priority": 2,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "…그걸 보셨군요."
+    },
+    {
+     "s": "cleaner",
+     "t": "네. 9시 15분쯤 비상계단에서 지배인님을 마주쳤어요. 손에 마스터키를 들고 계셨고요."
+    },
+    {
+     "s": "cleaner",
+     "t": "모른 척하라고는 안 하셨지만… 퇴직금 정산을 지배인님이 하시거든요. 무서웠어요."
+    }
+   ],
+   "effects": [
+    "give:T_C2"
+   ]
+  },
+  {
+   "id": "c_p_keylog",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase>=Investigation&!has:T_C2",
+   "auto": false,
+   "once": true,
+   "present": "H01|D2|D1",
+   "priority": 1,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "기록이 지워져 있다고요? …그럼 저도 더는 숨길 수 없겠네요."
+    },
+    {
+     "s": "cleaner",
+     "t": "9시 15분쯤, 비상계단에서 지배인님을 봤어요. 마스터키를 들고 내려가시더라고요."
+    }
+   ],
+   "effects": [
+    "give:T_C2"
+   ]
+  },
+  {
+   "id": "c_p_contract",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H04|H02|D3",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "그 계약서… 예전에 지배인님이 밤늦게 옛 장부를 고치시는 걸 본 적이 있어요."
+    },
+    {
+     "s": "cleaner",
+     "t": "98년쯤 서류였던 것 같아요. 그땐 별생각 없었는데…"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_p_weapon",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H08|H03|D4",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "그건 객실마다 있는 등대 장식품이잖아요. 분실물 서랍에요?"
+    },
+    {
+     "s": "cleaner",
+     "t": "그 서랍은 프런트 사람만 열어요. 저도 열쇠가 없어요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "c_p_photo",
+   "npc": "cleaner",
+   "label": "",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "H09|H10",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "cleaner",
+     "t": "98년 사진이네요. 저도 저기… 어머, 오른쪽 끝의 저 사람은 누구죠? 이런 사람이 있었나…"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "s_hello",
+   "npc": "stranger",
+   "label": "",
+   "cond": "",
+   "auto": true,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "stranger",
+     "t": "당신도 초대장을 받았군요."
+    },
+    {
+     "s": "stranger",
+     "t": "이 호텔은 오늘 밤 사라져요. 남는 건 기록뿐이죠. …당신도."
+    }
+   ],
+   "effects": [
+    "flag:met_stranger",
+    "give:T_S1"
+   ]
+  },
+  {
+   "id": "s_who",
+   "npc": "stranger",
+   "label": "당신은 누구죠?",
+   "cond": "",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "stranger",
+     "t": "체크인 기록을 보면 알 수 있을 텐데요. …아, 없겠네요."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "s_case",
+   "npc": "stranger",
+   "label": "사건에 대해 아는 게 있나요?",
+   "cond": "phase>=Investigation",
+   "auto": false,
+   "once": true,
+   "present": "",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "stranger",
+     "t": "기록은 거짓말을 해요. 고칠 수 있으니까. 하지만 당신이 본 것은 아직 아무도 고치지 않았죠."
+    },
+    {
+     "s": "stranger",
+     "t": "당신이 본 것을 믿어요. 그게 여기서 유일하게 수정되지 않은 기록이니까."
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": "s_p_photo",
+   "npc": "stranger",
+   "label": "",
+   "cond": "",
+   "auto": false,
+   "once": true,
+   "present": "H09|H10",
+   "priority": 0,
+   "lines": [
+    {
+     "s": "stranger",
+     "t": "그 사진 속의 나요? 나는 거기 있었어요. 늘 있었죠."
+    },
+    {
+     "s": "stranger",
+     "t": "누군가 기록의 빈칸을 채워야 했으니까."
+    }
+   ],
+   "effects": []
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i_entrance",
+   "prompt": "출입문",
+   "cases": [
+    {
+     "cond": "",
+     "text": "밖은 폭우다. 길이 보이지 않는다. 오늘 밤은 이 호텔을 떠날 수 없다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_notice",
+   "prompt": "안내문 읽기",
+   "cases": [
+    {
+     "cond": "",
+     "text": "「영업 종료 안내 — 호텔 루멘은 소유권 이전에 따라 오늘 밤을 마지막으로 영업을 종료합니다. 마지막 밤을 함께해 주신 모든 방문자께 감사드립니다. — 지배인 한서진」",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_bell",
+   "prompt": "벨 누르기",
+   "cases": [
+    {
+     "cond": "phase=PreIncident&flag:beat_B04",
+     "text": "딩— … 아무도 나오지 않는다. 프런트가 비어 있다.",
+     "doc": "",
+     "sound": "sfx_bell",
+     "effects": [
+      "give:W3"
+     ]
+    },
+    {
+     "cond": "phase=Ending",
+     "text": "딩— … 소리가 텅 빈 로비에 오래 울린다.",
+     "doc": "",
+     "sound": "sfx_bell",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "딩—",
+     "doc": "",
+     "sound": "sfx_bell",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_terminal",
+   "prompt": "프런트 단말기",
+   "cases": [
+    {
+     "cond": "phase>=Investigation&!has:H01",
+     "text": "",
+     "doc": "H01",
+     "sound": "sfx_page",
+     "effects": [
+      "give:H01"
+     ]
+    },
+    {
+     "cond": "phase>=Investigation",
+     "text": "",
+     "doc": "H01",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "프런트 단말기. 손님이 만질 물건은 아니다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_phone",
+   "prompt": "전화기",
+   "cases": [
+    {
+     "cond": "phase>=Investigation",
+     "text": "",
+     "doc": "",
+     "sound": "sfx_phone_ring",
+     "effects": [
+      "deduction"
+     ]
+    },
+    {
+     "cond": "phase=Ending",
+     "text": "수화기 너머로 빗소리만 들린다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "구식 다이얼 전화기. 수화기를 들면 잡음이 들린다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_safe",
+   "prompt": "금고 살펴보기",
+   "cases": [
+    {
+     "cond": "phase>=Investigation&!has:H06",
+     "text": "금고 앞 바닥에 무언가 떨어져 있다. 은색 라이터다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "give:H06"
+     ]
+    },
+    {
+     "cond": "phase>=Investigation",
+     "text": "굳게 잠긴 금고. 다이얼 주변에 새 긁힌 자국이 있다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "손님들의 귀중품을 맡아 두는 프런트 금고.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_lostfound",
+   "prompt": "분실물 서랍 열기",
+   "cases": [
+    {
+     "cond": "phase>=Investigation&has:H03&!has:H08",
+     "text": "",
+     "doc": "H08",
+     "sound": "sfx_stinger",
+     "effects": [
+      "give:H08"
+     ]
+    },
+    {
+     "cond": "phase>=Investigation&has:H08",
+     "text": "수건에 싸인 청동 장식품이 그대로 있다. 손대지 않는 편이 좋겠다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "phase>=Investigation",
+     "text": "분실물 서랍. 우산, 장갑, 오래된 열쇠… 안쪽에 묵직한 수건 뭉치가 있다. 무엇인지는 아직 모르겠다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "'분실물' 이라고 적힌 서랍. 프런트 안쪽이다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_keyrack",
+   "prompt": "열쇠 보관함",
+   "cases": [
+    {
+     "cond": "phase>=Investigation",
+     "text": "객실 열쇠 보관함. 마스터키 고리에 열쇠가 걸려 있다. 열쇠 끝이 젖어 있다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "객실 열쇠 보관함. 몇몇 고리가 비어 있다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_officedoor",
+   "prompt": "사무실 문",
+   "cases": [
+    {
+     "cond": "",
+     "text": "직원 사무실. '관계자 외 출입 금지'. 잠겨 있다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_office_desk",
+   "prompt": "책상 서랍 열기",
+   "cases": [
+    {
+     "cond": "!has:H04",
+     "text": "",
+     "doc": "H04",
+     "sound": "",
+     "effects": [
+      "give:H04"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "",
+     "doc": "H04",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_office_cabinet",
+   "prompt": "서류 캐비닛",
+   "cases": [
+    {
+     "cond": "",
+     "text": "연도별 회계 서류가 빽빽하다. 1998년 칸만 텅 비어 있다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_newspaper",
+   "prompt": "신문 읽기",
+   "cases": [
+    {
+     "cond": "!has:N01",
+     "text": "",
+     "doc": "N01",
+     "sound": "",
+     "effects": [
+      "give:N01"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "",
+     "doc": "N01",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_elevator_1F",
+   "prompt": "엘리베이터 (2층으로)",
+   "cases": [
+    {
+     "cond": "flag:checked_in&phase<Ending",
+     "text": "",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "elevator:2F"
+     ]
+    },
+    {
+     "cond": "phase=Ending",
+     "text": "버튼을 눌러도 아무 반응이 없다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "체크인부터 하자. 프런트는 정면에 있다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_elevator_2F",
+   "prompt": "엘리베이터 (1층으로)",
+   "cases": [
+    {
+     "cond": "",
+     "text": "",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "elevator:1F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i_window",
+   "prompt": "창밖 보기",
+   "cases": [
+    {
+     "cond": "",
+     "text": "빗줄기가 유리창을 때린다. 길 건너편 가로등조차 보이지 않는다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_201_locked",
+   "prompt": "201호",
+   "cases": [
+    {
+     "cond": "",
+     "text": "201호. 내 방이다. 체크인을 먼저 해야 한다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_202door",
+   "prompt": "202호",
+   "cases": [
+    {
+     "cond": "phase<Incident",
+     "text": "202호. 잠겨 있다. 안에서 TV 소리가 희미하게 들린다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "202호. 윤태오의 방이다. 잠겨 있다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_203door",
+   "prompt": "203호",
+   "cases": [
+    {
+     "cond": "phase=PreIncident&flag:beat_B04&!has:W2",
+     "text": "문에 귀를 대 본다… 안에서 두 남자의 목소리가 들린다. 한 사람은 낮고 침착하다.",
+     "doc": "",
+     "sound": "sfx_voices_muffled",
+     "effects": [
+      "give:W2"
+     ]
+    },
+    {
+     "cond": "phase=PreIncident&flag:beat_B04",
+     "text": "안에서 여전히 낮은 말소리가 이어진다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "203호. 잠겨 있다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_204door",
+   "prompt": "204호",
+   "cases": [
+    {
+     "cond": "",
+     "text": "204호. 빈 방이다. 오늘은 아무도 묵지 않는다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_stairdoor",
+   "prompt": "비상계단",
+   "cases": [
+    {
+     "cond": "",
+     "text": "직원용 비상계단. 바깥쪽에서는 열리지 않는다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_linendoor",
+   "prompt": "린넨실",
+   "cases": [
+    {
+     "cond": "",
+     "text": "린넨실. '직원 전용'. 잠겨 있다.",
+     "doc": "",
+     "sound": "sfx_door_locked",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_photo",
+   "prompt": "사진 보기",
+   "cases": [
+    {
+     "cond": "flag:photo_changed&!has:H09",
+     "text": "",
+     "doc": "H09",
+     "sound": "sfx_stinger",
+     "effects": [
+      "give:H09"
+     ]
+    },
+    {
+     "cond": "flag:photo_changed",
+     "text": "",
+     "doc": "H09",
+     "sound": "",
+     "effects": []
+    },
+    {
+     "cond": "",
+     "text": "1998년 호텔 루멘 직원 단체 사진. 네 사람. 젊은 시절의 지배인과 박미정이 보인다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "flag:saw_photo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i_bed201",
+   "prompt": "침대에서 쉬기",
+   "cases": [
+    {
+     "cond": "phase=PreIncident&flag:beat_B04",
+     "text": "",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "rest"
+     ]
+    },
+    {
+     "cond": "phase=PreIncident",
+     "text": "아직 잠이 오지 않는다. 호텔을 조금 더 둘러보자.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "flag:visited_201"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "지금은 잠을 잘 상황이 아니다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_guide201",
+   "prompt": "안내 책자",
+   "cases": [
+    {
+     "cond": "",
+     "text": "〈호텔 루멘 객실 안내〉 모든 객실에는 호텔의 상징인 청동 '루멘 등대'가 놓여 있습니다. 1987년 개관 기념으로 제작된 이 장식품은 객실의 작은 등대가 되어 드릴 것입니다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "flag:visited_201"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i_ornament201",
+   "prompt": "청동 장식품",
+   "cases": [
+    {
+     "cond": "!has:W4",
+     "text": "청동 등대 장식품. 생각보다 훨씬 무겁다. 받침이 둥글다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "give:W4",
+      "flag:visited_201"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "201호의 청동 등대. 묵직하다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_wardrobe",
+   "prompt": "옷장",
+   "cases": [
+    {
+     "cond": "",
+     "text": "빈 옷걸이 몇 개와 호텔 가운 한 벌.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "flag:visited_201"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i_body",
+   "prompt": "시신 살펴보기",
+   "cases": [
+    {
+     "cond": "!has:H00",
+     "text": "강도윤. 책상 옆에 쓰러져 있다. 뒤통수에 둔기로 맞은 상처. 몸이 아직 따뜻하다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "give:H00"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "더는 움직이지 않는다. 경찰이 오기 전까지 현장을 지켜야 한다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_memo",
+   "prompt": "수첩 읽기",
+   "cases": [
+    {
+     "cond": "!has:H02",
+     "text": "",
+     "doc": "H02",
+     "sound": "",
+     "effects": [
+      "give:H02"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "",
+     "doc": "H02",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_shelf203",
+   "prompt": "선반 살펴보기",
+   "cases": [
+    {
+     "cond": "!has:H03",
+     "text": "선반의 먼지 위에 둥근 자국이 남아 있다. 무언가 놓여 있던 자리만 깨끗하다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "give:H03"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "둥근 자국. 201호라면 이 자리에… 청동 등대가 있었다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_briefcase",
+   "prompt": "서류 가방",
+   "cases": [
+    {
+     "cond": "",
+     "text": "열린 서류 가방. 인수 실사 서류 사이로 '98년 매매계약서 사본 대조 요청' 메모가 보인다.",
+     "doc": "",
+     "sound": "",
+     "effects": [
+      "flag:hint_contract"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i_chair",
+   "prompt": "넘어진 의자",
+   "cases": [
+    {
+     "cond": "",
+     "text": "의자가 넘어져 있다. 몸싸움이 있었던 것 같다. 하지만 오래 버티진 못한 듯하다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_worklog",
+   "prompt": "근무일지 읽기",
+   "cases": [
+    {
+     "cond": "!has:H07",
+     "text": "",
+     "doc": "H07",
+     "sound": "",
+     "effects": [
+      "give:H07"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "",
+     "doc": "H07",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_cart",
+   "prompt": "린넨 카트",
+   "cases": [
+    {
+     "cond": "",
+     "text": "세탁물 자루와 접힌 수건들. 203호로 가져가려던 수건 한 묶음이 따로 놓여 있다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_archive",
+   "prompt": "낡은 명부 펼치기",
+   "cases": [
+    {
+     "cond": "!has:H10",
+     "text": "",
+     "doc": "H10",
+     "sound": "sfx_whisper",
+     "effects": [
+      "give:H10"
+     ]
+    },
+    {
+     "cond": "",
+     "text": "",
+     "doc": "H10",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_archive_shelf",
+   "prompt": "기록 선반",
+   "cases": [
+    {
+     "cond": "",
+     "text": "모든 칸에 같은 날짜가 적힌 장부가 꽂혀 있다. 오늘 날짜다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": "i_receipt",
+   "prompt": "영수증 확인",
+   "cases": [
+    {
+     "cond": "",
+     "text": "〈호텔 루멘 — 체크아웃 영수증〉\n201호  1박\n\n방문 기록이 수정되었습니다.",
+     "doc": "",
+     "sound": "sfx_page",
+     "effects": [
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i_lounge_book",
+   "prompt": "책장",
+   "cases": [
+    {
+     "cond": "",
+     "text": "오래된 투숙객 방명록이 꽂혀 있다. 몇몇 페이지가 찢겨 나갔다.",
+     "doc": "",
+     "sound": "",
+     "effects": []
+    }
+   ]
+  }
+ ],
+ "deductions": [
+  {
+   "id": "d1",
+   "a": [
+    "T_M1"
+   ],
+   "b": [
+    "W1",
+    "W3",
+    "W6",
+    "T_Y2",
+    "T_C2",
+    "H07"
+   ],
+   "result": "D1"
+  },
+  {
+   "id": "d2",
+   "a": [
+    "H01"
+   ],
+   "b": [
+    "T_M1",
+    "T_C2",
+    "H07",
+    "W1"
+   ],
+   "result": "D2"
+  },
+  {
+   "id": "d3",
+   "a": [
+    "H02",
+    "N01"
+   ],
+   "b": [
+    "H04"
+   ],
+   "result": "D3"
+  },
+  {
+   "id": "d4",
+   "a": [
+    "H03",
+    "H00"
+   ],
+   "b": [
+    "W4",
+    "H08"
+   ],
+   "result": "D4"
+  },
+  {
+   "id": "d5",
+   "a": [
+    "H06",
+    "W6",
+    "T_Y2"
+   ],
+   "b": [
+    "T_Y1"
+   ],
+   "result": "D5"
+  }
+ ],
+ "hints": [
+  {
+   "cond": "phase=Arrival",
+   "text": "프런트의 지배인에게 말을 걸어 체크인하자."
+  },
+  {
+   "cond": "phase=PreIncident&!flag:beat_B02",
+   "text": "로비 왼편의 엘리베이터를 타고 2층으로 올라가 보자."
+  },
+  {
+   "cond": "phase=PreIncident&!flag:beat_B04",
+   "text": "2층을 둘러보자. 201호에서 짐을 풀어도 좋다. 주변 소리에 귀를 기울여 보자."
+  },
+  {
+   "cond": "phase=PreIncident",
+   "text": "201호 침대에서 쉴 수 있다. 그 전에 프런트나 203호 앞을 살펴봐도 좋다."
+  },
+  {
+   "cond": "phase=Incident",
+   "text": "비명이 들린 203호로 가 보자."
+  },
+  {
+   "cond": "phase>=Investigation&!has:H02",
+   "text": "사건 현장인 203호를 꼼꼼히 조사하자. 책상, 선반, 시신."
+  },
+  {
+   "cond": "phase>=Investigation&!has:T_M1",
+   "text": "1층 프런트의 지배인에게 사건 당시 어디에 있었는지 물어보자."
+  },
+  {
+   "cond": "phase>=Investigation&!has:H01",
+   "text": "프런트 단말기에서 객실 출입 기록을 확인할 수 있다."
+  },
+  {
+   "cond": "phase>=Investigation&!has:H07",
+   "text": "박미정은 뭐든 일지에 적는다고 했다. 2층 린넨실을 찾아보자."
+  },
+  {
+   "cond": "phase>=Investigation&!has:H04",
+   "text": "피해자의 메모에 적힌 98년 계약서… 1층 직원 사무실(프런트 뒤)에 있을지도 모른다."
+  },
+  {
+   "cond": "phase>=Investigation&has:H03&!has:H08",
+   "text": "203호에서 사라진 장식품은 어디로 갔을까? 프런트 안쪽을 살펴보자."
+  },
+  {
+   "cond": "phase>=Investigation&!has:H06",
+   "text": "프런트 금고 주변을 살펴보자."
+  },
+  {
+   "cond": "phase>=Investigation&has:H06&!has:T_Y2",
+   "text": "라이터를 윤태오에게 '증거 제시'해 보자."
+  },
+  {
+   "cond": "phase>=Investigation&!has:D1",
+   "text": "수사 노트에서 지배인의 진술(T_M1)을 고르고 '연결하기'로 그와 모순되는 기록을 이어 보자."
+  },
+  {
+   "cond": "phase>=Investigation&!has:D3",
+   "text": "피해자의 메모와 계약서 사본을 연결해 보자."
+  },
+  {
+   "cond": "phase>=Investigation",
+   "text": "단서가 충분히 모였다. 로비의 전화기로 최종 추리를 제출하자."
+  },
+  {
+   "cond": "phase=Ending",
+   "text": "프런트로 가자."
+  }
+ ],
+ "verdictChoices": [
+  {
+   "id": "culprit",
+   "title": "강도윤을 죽인 사람은 누구인가?",
+   "options": [
+    {
+     "id": "manager",
+     "label": "한서진 — 지배인"
+    },
+    {
+     "id": "guest",
+     "label": "윤태오 — 장기 투숙객"
+    },
+    {
+     "id": "cleaner",
+     "label": "박미정 — 청소 직원"
+    },
+    {
+     "id": "stranger",
+     "label": "이현 — 정체불명의 손님"
+    }
+   ]
+  },
+  {
+   "id": "motive",
+   "title": "범행 동기는 무엇인가?",
+   "options": [
+    {
+     "id": "forgery",
+     "label": "98년 계약서 위조가 드러나는 것을 막기 위해"
+    },
+    {
+     "id": "debt",
+     "label": "빌린 돈과 차용증 문제를 없애기 위해"
+    },
+    {
+     "id": "grudge",
+     "label": "폐업과 해고에 대한 원한"
+    },
+    {
+     "id": "none",
+     "label": "동기 없는 우발적 다툼"
+    }
+   ]
+  },
+  {
+   "id": "method",
+   "title": "범행 수법은 무엇인가?",
+   "options": [
+    {
+     "id": "ornament",
+     "label": "객실의 청동 등대 장식품으로 내리쳤다"
+    },
+    {
+     "id": "poison",
+     "label": "음료에 독을 탔다"
+    },
+    {
+     "id": "choke",
+     "label": "목을 졸랐다"
+    },
+    {
+     "id": "push",
+     "label": "밀쳐 넘어뜨렸다"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "culprit": "manager",
+  "motive": "forgery",
+  "method": "ornament",
+  "keyEvidence": [
+   "H01",
+   "H07",
+   "T_C2",
+   "T_Y2",
+   "W1",
+   "W3",
+   "H08",
+   "D1",
+   "D2",
+   "D4"
+  ]
+ },
+ "coreItems": [
+  "W1",
+  "W3",
+  "W4",
+  "H00",
+  "H01",
+  "H02",
+  "H03",
+  "H04",
+  "H06",
+  "H07",
+  "H08",
+  "T_M1",
+  "T_Y2",
+  "T_C2",
+  "D1",
+  "D3"
+ ],
+ "endings": [
+  {
+   "id": "correct",
+   "title": "진실 복원",
+   "text": "강도윤은 인수 실사 중 1998년 매매계약서의 서명이 위조되었다는 사실을 알아냈다. 위조된 사본을 보관해 온 사람은 지배인 한서진이었다.\n\n20:42 마스터키를 챙긴 한서진은 21:05 비상계단으로 올라와 203호에 들어갔다. 말다툼 끝에 21:12, 객실의 청동 등대 장식품으로 강도윤을 내리쳤다.\n\n21:15 비상계단으로 내려오다 박미정과 마주쳤고, 21:17 프런트에서 키 로그의 21:05 기록을 지운 뒤 흉기를 분실물 서랍에 숨겼다. 그리고 \"9시부터 로비에 있었다\"고 말했다.\n\n그러나 그 시각 로비는 비어 있었다. 윤태오가, 박미정의 일지가, 그리고 당신이 그것을 보았다."
+  },
+  {
+   "id": "partial",
+   "title": "불완전한 복원",
+   "text": "범인은 맞혔다. 하지만 이야기의 일부가 어긋나 있다.\n\n강도윤은 인수 실사 중 1998년 매매계약서의 서명이 위조되었다는 사실을 알아냈다. 위조된 사본을 보관해 온 사람은 지배인 한서진이었다.\n\n20:42 마스터키를 챙긴 한서진은 21:05 비상계단으로 올라와 203호에 들어갔다. 말다툼 끝에 21:12, 객실의 청동 등대 장식품으로 강도윤을 내리쳤다.\n\n21:15 비상계단으로 내려오다 박미정과 마주쳤고, 21:17 프런트에서 키 로그의 21:05 기록을 지운 뒤 흉기를 분실물 서랍에 숨겼다. 그리고 \"9시부터 로비에 있었다\"고 말했다.\n\n그러나 그 시각 로비는 비어 있었다. 윤태오가, 박미정의 일지가, 그리고 당신이 그것을 보았다.\n\n<color=#D6AB5C>틀린 항목을 다시 확인하고 추리를 다시 제출할 수 있다.</color>"
+  },
+  {
+   "id": "wrong",
+   "title": "잘못된 기록",
+   "text": "당신의 추리는 기록되었다. 그러나 호텔의 문은 닫히지 않았다.\n\n누군가는 여전히 거짓말을 하고 있다. 사건 당시 '로비'에 누가 있었는지, 다시 확인해 보자.\n\n<color=#D6AB5C>수사를 계속하거나 다시 추리할 수 있다.</color>"
+  },
+  {
+   "id": "stranger",
+   "title": "기록에 없는 사람",
+   "text": "이현은 희미하게 웃었다.\n\"기록에 없는 사람은 누구도 해칠 수 없어요. …기록을 고칠 수 있는 사람이라면 몰라도.\"\n\n<color=#D6AB5C>이 사건의 범인은 기록 속에 있다. 다시 추리할 수 있다.</color>"
+  },
+  {
+   "id": "collapse",
+   "title": "기록 붕괴",
+   "text": "세 번의 추리가 모두 기록과 어긋났다.\n경찰이 도착하기 전에 진실을 복원하지 못했다.\n호텔 루멘의 기록은 '그들'의 방식으로 확정되었다.\n\n— 203호의 손님은 혼자 넘어졌다. 21시 5분, 203호에 들어간 사람은 없다."
+  }
+ ],
+ "truthText": "강도윤은 인수 실사 중 1998년 매매계약서의 서명이 위조되었다는 사실을 알아냈다. 위조된 사본을 보관해 온 사람은 지배인 한서진이었다.\n\n20:42 마스터키를 챙긴 한서진은 21:05 비상계단으로 올라와 203호에 들어갔다. 말다툼 끝에 21:12, 객실의 청동 등대 장식품으로 강도윤을 내리쳤다.\n\n21:15 비상계단으로 내려오다 박미정과 마주쳤고, 21:17 프런트에서 키 로그의 21:05 기록을 지운 뒤 흉기를 분실물 서랍에 숨겼다. 그리고 \"9시부터 로비에 있었다\"고 말했다.\n\n그러나 그 시각 로비는 비어 있었다. 윤태오가, 박미정의 일지가, 그리고 당신이 그것을 보았다.",
+ "timeline": [
+  {
+   "item": "",
+   "person": "player",
+   "t": "20:30",
+   "t2": "",
+   "place": "로비 · 체크인",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "W5",
+   "person": "victim",
+   "t": "20:35",
+   "t2": "",
+   "place": "2F 복도 · 윤태오와 언쟁",
+   "kind": "witness",
+   "note": ""
+  },
+  {
+   "item": "W5",
+   "person": "guest",
+   "t": "20:35",
+   "t2": "",
+   "place": "2F 복도 · 강도윤과 언쟁",
+   "kind": "witness",
+   "note": ""
+  },
+  {
+   "item": "H07",
+   "person": "manager",
+   "t": "20:42",
+   "t2": "",
+   "place": "마스터키 반출 (일지)",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "H01",
+   "person": "victim",
+   "t": "20:50",
+   "t2": "",
+   "place": "203호 입실 (키 로그)",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "H07",
+   "person": "victim",
+   "t": "20:55",
+   "t2": "",
+   "place": "수건 요청 (일지)",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "T_M1",
+   "person": "manager",
+   "t": "21:00",
+   "t2": "21:20",
+   "place": "로비 프런트",
+   "kind": "claim",
+   "note": "본인 진술"
+  },
+  {
+   "item": "T_Y1",
+   "person": "guest",
+   "t": "21:00",
+   "t2": "21:20",
+   "place": "202호에서 잠",
+   "kind": "claim",
+   "note": "본인 진술"
+  },
+  {
+   "item": "W1",
+   "person": "manager",
+   "t": "21:05",
+   "t2": "",
+   "place": "2F 복도 → 203호",
+   "kind": "witness",
+   "note": ""
+  },
+  {
+   "item": "W3",
+   "person": "manager",
+   "t": "21:06",
+   "t2": "",
+   "place": "프런트 비어 있음",
+   "kind": "witness",
+   "note": ""
+  },
+  {
+   "item": "W6",
+   "person": "guest",
+   "t": "21:06",
+   "t2": "",
+   "place": "1F 프런트 앞",
+   "kind": "witness",
+   "note": ""
+  },
+  {
+   "item": "T_Y2",
+   "person": "guest",
+   "t": "21:06",
+   "t2": "",
+   "place": "프런트 금고 시도",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "W2",
+   "person": "manager",
+   "t": "21:08",
+   "t2": "",
+   "place": "203호 안 · 두 목소리",
+   "kind": "witness",
+   "note": ""
+  },
+  {
+   "item": "H07",
+   "person": "cleaner",
+   "t": "21:10",
+   "t2": "",
+   "place": "라운지 정리 (일지)",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "H00",
+   "person": "victim",
+   "t": "21:12",
+   "t2": "",
+   "place": "사망 추정 시각",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "phase",
+   "person": "player",
+   "t": "21:12",
+   "t2": "21:20",
+   "place": "201호에서 휴식 중",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "T_C2",
+   "person": "manager",
+   "t": "21:15",
+   "t2": "",
+   "place": "비상계단 · 마스터키",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "T_C2",
+   "person": "cleaner",
+   "t": "21:15",
+   "t2": "",
+   "place": "비상계단 · 지배인과 마주침",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "H01",
+   "person": "manager",
+   "t": "21:17",
+   "t2": "",
+   "place": "키 로그 수정 (관리자 계정)",
+   "kind": "fact",
+   "note": ""
+  },
+  {
+   "item": "T_C1",
+   "person": "cleaner",
+   "t": "21:20",
+   "t2": "",
+   "place": "203호 · 시신 발견",
+   "kind": "fact",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+Fonts used by 《마지막 방문자》 (subset to Hangul + Latin + symbols; some merged with pyftmerge).
+Licenses: SIL Open Font License 1.1 unless noted — full texts in Docs/licenses/.
+
+- LV-Sans / LV-SansBold : Pretendard (Kil Hyung-jin) — HUD, menus
+- LV-Serif / LV-SerifBold : Nanum Myeongjo (NAVER) — documents, dossier body
+- LV-Display : IM Fell English (Igino Marini, OFL) for Latin + Nanum Myeongjo ExtraBold (NAVER) for Hangul — titles, headers, stamps
+- LV-Mono : Special Elite (Astigmatic, Apache License 2.0) for Latin + Nanum Gothic Coding (NAVER) for Hangul — typewriter labels, logs
+- LV-Hand : Nanum Pen Script (NAVER) — detective's handwriting
+- LV-Brush : Nanum Brush Script (NAVER) — brush titles, result sheet
